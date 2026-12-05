@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-04T06:33:39.217639+00:00",
+ "generated": "2026-12-05T14:52:36.295911+00:00",
  "source": "FRED daily (energy) + gold-api (metals) + FRED/WB monthly + WFP PPP",
- "code_commit": "3a728d236c38e20bb71cba3938c0db80bee396cd",
+ "code_commit": "995b2da9c2df302cd76519667ed9489af4a86f34",
  "anchors": {
   "crude": {
    "price_usd_per_unit": 98.28,
@@ -28,33 +28,33 @@
    "freq": "daily"
   },
   "gold": {
-   "price_usd_per_unit": 3645.620117,
+   "price_usd_per_unit": 3795.149902,
    "sources": {
-    "gold-api": 3645.620117
+    "gold-api": 3795.149902
    },
    "vol20d_ann": 0.15,
    "history_12m": [],
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-05",
    "freq": "daily"
   },
   "silver": {
-   "price_usd_per_unit": 43.295502,
+   "price_usd_per_unit": 46.3535,
    "sources": {
-    "gold-api": 43.295502
+    "gold-api": 46.3535
    },
    "vol20d_ann": 0.15,
    "history_12m": [],
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-05",
    "freq": "daily"
   },
   "copper": {
-   "price_usd_per_unit": 12087.318576,
+   "price_usd_per_unit": 12218.15175,
    "sources": {
-    "gold-api": 12087.318576
+    "gold-api": 12218.15175
    },
    "vol20d_ann": 0.15,
    "history_12m": [],
-   "as_of": "2026-12-04",
+   "as_of": "2026-12-05",
    "freq": "daily"
   },
   "wheat": {
@@ -62,7 +62,7 @@
    "sources": {
     "FRED-WB": 217.491091
    },
-   "vol20d_ann": 0.2689,
+   "vol20d_ann": 0.2772,
    "history_12m": [
     169.203288,
     165.62667,
@@ -85,7 +85,7 @@
    "sources": {
     "FRED-WB": 216.923334
    },
-   "vol20d_ann": 0.1859,
+   "vol20d_ann": 0.1946,
    "history_12m": [
     201.657888,
     205.31508,
@@ -108,7 +108,7 @@
    "sources": {
     "FRED-WB": 467.0
    },
-   "vol20d_ann": 0.1678,
+   "vol20d_ann": 0.1754,
    "history_12m": [
     336.0,
     388.695652,
@@ -131,7 +131,7 @@
    "sources": {
     "FRED-WB": 458.831623
    },
-   "vol20d_ann": 0.1835,
+   "vol20d_ann": 0.1685,
    "history_12m": [
     410.169359,
     391.549884,
@@ -154,7 +154,7 @@
    "sources": {
     "FRED-WB": 3060.880909
    },
-   "vol20d_ann": 0.2031,
+   "vol20d_ann": 0.213,
    "history_12m": [
     2819.0615,
     2875.897727,
@@ -177,7 +177,7 @@
    "sources": {
     "FRED-WB": 0.445744
    },
-   "vol20d_ann": 0.2311,
+   "vol20d_ann": 0.2226,
    "history_12m": [
     0.322382,
     0.32926,
