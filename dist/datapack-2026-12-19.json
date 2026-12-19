@@ -1,0 +1,38 @@
+{
+ "generated": "2026-12-19T11:17:25.797930+00:00",
+ "source": "FRED daily (energy) + gold-api (metals) + FRED/WB monthly + WFP PPP",
+ "code_commit": "d65a9660dedd7f29cc0fadbd7760d6b4b5967b1c",
+ "anchors": {
+  "gold": {
+   "price_usd_per_unit": 3657.75,
+   "sources": {
+    "gold-api": 3657.75
+   },
+   "vol20d_ann": 0.15,
+   "history_12m": [],
+   "as_of": "2026-12-19",
+   "freq": "daily"
+  },
+  "silver": {
+   "price_usd_per_unit": 42.906502,
+   "sources": {
+    "gold-api": 42.906502
+   },
+   "vol20d_ann": 0.15,
+   "history_12m": [],
+   "as_of": "2026-12-19",
+   "freq": "daily"
+  },
+  "copper": {
+   "price_usd_per_unit": 11786.319602,
+   "sources": {
+    "gold-api": 11786.319602
+   },
+   "vol20d_ann": 0.15,
+   "history_12m": [],
+   "as_of": "2026-12-19",
+   "freq": "daily"
+  }
+ },
+ "linked": {}
+}
