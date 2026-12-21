@@ -1,0 +1,44 @@
+{
+ "collected_at": "2026-12-21T13:46:44.040412+00:00",
+ "sources": {
+  "wti": {
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "brent": {
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "natgas": {
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "gold": {
+   "price": 3636.719971,
+   "as_of": "2026-12-21T13:48:04Z"
+  },
+  "silver": {
+   "price": 42.6175,
+   "as_of": "2026-12-21T13:48:03Z"
+  },
+  "copper": {
+   "price": 5.346191,
+   "as_of": "2026-12-21T13:48:06Z"
+  },
+  "wheat": {
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "maize": {
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "rice": {
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "sugar": {
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "soyoil": {
+   "error": "HTTP Error 403: Forbidden"
+  },
+  "aluminum": {
+   "error": "HTTP Error 403: Forbidden"
+  }
+ }
+}
