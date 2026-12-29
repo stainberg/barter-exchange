@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-28T15:03:36.120283+00:00",
+ "generated": "2026-12-29T14:12:08.517507+00:00",
  "source": "FRED daily (energy) + gold-api (metals) + FRED/WB monthly + WFP PPP",
- "code_commit": "5fa270944ac86e3c1c9b6e94da7e8c0297154b6e",
+ "code_commit": "5edd5d8da6f88e35fe91634ba92fc6c9a6435b7e",
  "anchors": {
   "crude": {
    "price_usd_per_unit": 93.05,
@@ -28,23 +28,23 @@
    "freq": "daily"
   },
   "gold": {
-   "price_usd_per_unit": 3592.800049,
+   "price_usd_per_unit": 3588.02002,
    "sources": {
-    "gold-api": 3592.800049
+    "gold-api": 3588.02002
    },
    "vol20d_ann": 0.15,
    "history_12m": [],
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "freq": "daily"
   },
   "silver": {
-   "price_usd_per_unit": 41.835999,
+   "price_usd_per_unit": 42.188499,
    "sources": {
-    "gold-api": 41.835999
+    "gold-api": 42.188499
    },
    "vol20d_ann": 0.15,
    "history_12m": [],
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "freq": "daily"
   },
   "copper": {
@@ -54,7 +54,7 @@
    },
    "vol20d_ann": 0.15,
    "history_12m": [],
-   "as_of": "2026-12-28",
+   "as_of": "2026-12-29",
    "freq": "daily"
   },
   "wheat": {
